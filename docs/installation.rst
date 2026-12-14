@@ -12,10 +12,12 @@ Via pip
 
     pip install ebltable
 
-Via conda (coming soon)
------------------------
+Via conda
+---------
 
-A conda-forge package is in preparation.
+.. code-block:: bash
+
+    conda install -c conda-forge ebltable
 
 Dependencies
 ------------
